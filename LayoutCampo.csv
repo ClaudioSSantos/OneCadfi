@@ -1,0 +1,103 @@
+1;TP_FUNDO;A;t;TipoFundo;Tipo do fundo;t;1;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+2;CNPJ_FUNDO;B;t;Cnpj;CNPJ do fundo;t;2;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+3;DENOM_SOCIAL;C;t;DenominacaoSocial;Denominação social do fundo;t;3;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+4;DT_REG;D;t;DataRegistro;Data de registro do fundo;t;4;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+5;DT_CONST;E;t;DataConstituicao;Data de constituição do fundo;t;5;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+6;CD_CVM;F;t;CodigoCvm;Código CVM para o fundo;t;6;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+7;DT_CANCEL;G;t;DataCancelamento;Data de cancelamento do fundo;t;7;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+8;SIT;H;t;Situacao;Situação do fundo;t;8;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+9;DT_INI_SIT;I;t;SituacaoDataInicial;Data inicial da situação do fundo;t;9;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+10;DT_INI_ATIV;J;t;AtividadeDataInicial;Data de início de atividade do fundo;t;10;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+11;DT_INI_EXERC;K;t;ExercicioDataInicial;Data de início do exercício social do fundo;t;11;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+12;DT_FIM_EXERC;L;t;ExercicioDataFinal;Data final do exercício social do fundo;t;12;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+13;CLASSE;M;t;Classe;Classe do fundo;t;13;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+14;DT_INI_CLASSE;N;t;ClasseDataInicial;Data inicial da classe do fundo;t;14;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+15;RENTAB_FUNDO;O;t;Rentabilidade;Forma de rentabilidade do fundo;t;15;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+16;CONDOM;P;t;Condominio;Forma do condomínio do fundo;t;16;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+17;FUNDO_COTAS;Q;t;Cotas;Fundo de cotas;t;17;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+18;FUNDO_EXCLUSIVO;R;t;Exclusivo;Fundo exclusivo;t;18;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+19;TRIB_LPRAZO;S;t;TributacaoLongoPrazo;Possui tributação de longo prazo;t;19;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+20;PUBLICO_ALVO;T;t;PublicoAlvo;Público-alvo do fundo;t;20;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+21;ENTID_INVEST;U;t;EntidadeInvestimento;Fundo é entidade investimento;t;21;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+22;TAXA_PERFM;V;t;TaxaPerformance;Taxa de performance do fundo;t;22;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+23;INF_TAXA_PERFM;W;t;TaxaPerformanceInfo;Informação sobre a taxa de performance;t;23;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+24;TAXA_ADM;X;t;TaxaAdministracao;Taxa de administração do fundo;t;24;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+25;INF_TAXA_ADM;Y;t;TaxaAdministracaoInfo;Informações sobre a taxa de administração;t;25;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+26;VL_PATRIM_LIQ;Z;t;PatrimonioLiquido;Patrimônio líquido do fundo;t;26;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+27;DT_PATRIM_LIQ;AA;t;PatrimonioLiquidoData;Data do patrimônio líquido;t;27;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+28;DIRETOR;AB;t;Diretor;Nome do diretor responsável pelo fundo;t;28;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+29;CNPJ_ADMIN;AC;t;CnpjAdministrador;CNPJ do administrador do fundo;t;29;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+30;ADMIN;AD;t;Administrador;Nome do administrador do fundo;t;30;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+31;PF_PJ_GESTOR;AE;t;TipoGestor;Tipo de pessoa do gestor do fundo (PF/PJ);t;31;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+32;CPF_CNPJ_GESTOR;AF;t;DocumentoGestor;Documento do gestor (CPF/CNPJ);t;32;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+33;GESTOR;AG;t;Gestor;Nome do gestor do fundo;t;33;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+34;CNPJ_AUDITOR;AH;t;CnpjAuditor;CNPJ do auditor do fundo;t;34;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+35;AUDITOR;AI;t;Auditor;Nome do auditor do fundo;t;35;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+36;CNPJ_CUSTODIANTE;AJ;t;CnpjCustodiante;CNPJ do custodiante do fundo;t;36;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+37;CUSTODIANTE;AK;t;Custodiante;Nome do custodiante do fundo;t;37;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+38;CNPJ_CONTROLADOR;AL;t;CnpjControlador;CNPJ do controlador do fundo;t;38;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+39;CONTROLADOR;AM;t;Controlador;Nome do controlador do fundo;t;39;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+40;INVEST_CEMPR_EXTER;AN;t;AplicarTotalExterior;Fundo pode aplicar 100% dos recursos no exterior;t;40;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+41;CLASSE_ANBIMA;AO;t;ClasseAnbima;Classe ANBIMA;t;41;1;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+42;ID_Registro_Fundo;A;t;IdRegistroFundo;Id do fundo (CVM);t;1;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+43;CNPJ_Fundo;B;t;CnpjFundo;CNPJ do fundo;t;2;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+44;Codigo_CVM;C;t;CodigoCvm;Código CVM para o fundo;t;3;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+45;Data_Registro;D;t;DataRegistro;Data de registro do fundo;t;4;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+46;Data_Constituicao;E;t;DataConstituicao;Data de constituição do fundo;t;5;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+47;Tipo_Fundo;F;t;TipoFundo;Tipo do fundo;t;6;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+48;Denominacao_Social;G;t;DenominacaoSocial;Denominação social do fundo;t;7;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+49;Data_Cancelamento;H;t;DataCancelamento;Data de cancelamento do fundo;t;8;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+50;Situacao;I;t;Situacao;Situação do fundo;t;9;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+51;Data_Inicio_Situacao;J;t;DataInicioSituacao;Data inicial da situação do fundo;t;10;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+52;Data_Adaptacao_RCVM175;K;t;DataAdaptacaoRCVM175;Data de adaptação RCVM175;t;11;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+53;Data_Inicio_Exercicio_Social;L;t;DataInicioExercicioSocial;Data de início do exercício social do fundo;t;12;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+54;Data_Fim_Exercicio_Social;M;t;DataFimExercicioSocial;Data final do exercício social do fundo;t;13;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+55;Patrimonio_Liquido;N;t;PatrimonioLiquido;Patrimônio líquido do fundo;t;14;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+56;Data_Patrimonio_Liquido;O;t;DataPatrimonioLiquido;Data do patrimônio líquido;t;15;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+57;Diretor;P;t;Diretor;Nome do diretor responsável pelo fundo;t;16;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+58;CNPJ_Administrador;Q;t;CnpjAdministrador;CNPJ do administrador do fundo;t;17;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+59;Administrador;R;t;Administrador;Nome do administrador do fundo;t;18;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+60;Tipo_Pessoa_Gestor;S;t;TipoPessoaGestor;Tipo de pessoa do gestor do fundo (PF/PJ);t;19;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+61;CPF_CNPJ_Gestor;T;t;DocumentoGestor;Documento do gestor (CPF/CNPJ);t;20;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+62;Gestor;U;t;Gestor;Nome do gestor do fundo;t;21;2;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+63;ID_Registro_Fundo;A;t;IdRegistroFundo;Id do fundo (CVM);t;1;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+64;ID_Registro_Classe;B;t;IdRegistroClasse;Id da classe (CVM);t;2;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+65;CNPJ_Classe;C;t;CnpjClasse;CNPJ da classe;t;3;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+66;Codigo_CVM;D;t;CodigoCvm;Código CVM para a classe;t;4;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+67;Data_Registro;E;t;DataRegistro;Data de registro da classe;t;5;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+68;Data_Constituicao;F;t;DataConstituicao;Data de constituição da classe;t;6;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+69;Data_Inicio;G;t;DataInicio;Data de início da classe;t;7;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+70;Tipo_Classe;H;t;TipoClasse;Tipo da classe;t;8;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+71;Denominacao_Social;I;t;DenominacaoSocial;Denominação social da classe;t;9;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+72;Situacao;J;t;Situacao;Situação da classe;t;10;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+73;Data_Inicio_Situacao;K;t;DataInicioSituacao;Data de início da situação;t;11;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+74;Classificacao;L;t;Classificacao;Classificação da classe;t;12;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+75;Indicador_Desempenho;M;t;IndicadorDesempenho;Indicador de desempenho da classe;t;13;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+76;Classe_Cotas;N;t;ClasseCotas;Classe de cotas;t;14;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+77;Classificacao_Anbima;O;t;ClasseAnbima;Classe ANBIMA;t;15;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+78;Tributacao_Longo_Prazo;P;t;TributacaoLongoPrazo;Possui tributação de longo prazo;t;16;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+79;Entidade_Investimento;Q;t;EntidadeInvestimento;Classe é entidade investimento;t;17;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+80;Permitido_Aplicacao_CemPorCento_Exterior;R;t;PermitidoAplicacaoCemPorCentoExterior;Classe pode aplicar 100% dos recursos no exterior;t;18;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+81;Classe_ESG;S;t;ClasseEsg;Classe ESG;t;19;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+83;Exclusivo;U;t;Exclusivo;Classe exclusiva;t;21;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+84;Publico_Alvo;V;t;PublicoAlvo;Público-alvo da classe;t;22;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+85;Patrimonio_Liquido;W;t;PatrimonioLiquido;Patrimônio líquido do fundo;t;23;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+86;Data_Patrimonio_Liquido;X;t;DataPatrimonioLiquido;Data do patrimônio líquido;t;24;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+87;CNPJ_Auditor;Y;t;CnpjAuditor;CNPJ do auditor da classe;t;25;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+88;Auditor;Z;t;Auditor;Nome do auditor da classe;t;26;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+89;CNPJ_Custodiante;AA;t;CnpjCustodiante;CNPJ do custodiante da classe;t;27;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+90;Custodiante;AB;t;Custodiante;Nome do custodiante da classe;t;28;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+91;CNPJ_Controlador;AC;t;CnpjControlador;CNPJ do controlador da classe;t;29;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+92;Controlador;AD;t;Controlador;Nome do controlador da classe;t;30;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+93;ID_Registro_Classe;A;t;IdRegistroClasse;Id da classe (CVM);t;1;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+94;ID_Subclasse;B;t;IdRegistroSubclasse;Id da subclasse (CVM);t;2;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+95;Codigo_CVM;C;t;CodigoCvm;Código CVM para a subclasse;t;3;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+96;Data_Constituicao;D;t;DataConstituicao;Data de constituição da subclasse;t;4;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+97;Data_Inicio;E;t;DataInicio;Data de inicio da subclasse;t;5;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+98;Denominacao_Social;F;t;DenominacaoSocial;Denominação social da subclasse;t;6;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+99;Situacao;G;t;Situacao;Situação da classe;t;7;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+100;Data_Inicio_Situacao;H;t;DataInicioSituacao;Data de início da situação;t;8;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+101;Forma_Condominio;I;t;Condominio;Forma do condomínio da subclasse;t;9;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+102;Exclusivo;J;t;Exclusivo;Subclasse exclusiva;t;10;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+103;Publico_Alvo;K;t;PublicoAlvo;Público-alvo da subclasse;t;11;4;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03
+82;Forma_Condominio;T;t;FormaCondominio;Forma do condomínio da classe;t;20;3;502;2025-09-03 16:12:33.375824-03;2025-09-03 16:12:33.375824-03

@@ -1,0 +1,29 @@
+version: '3.9'
+services:
+  postgres:
+    image: postgres:16
+    container_name: onecadfi-postgres
+    environment:
+      POSTGRES_USER: onecadfi
+      POSTGRES_PASSWORD: "@G7p!zQw2rXbL9vT"
+      POSTGRES_DB: one-cadfi
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: onecadfi-api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ConnectionStrings__DefaultConnection=Host=postgres;Port=5432;Database=one-cadfi;Username=onecadfi;Password=@G7p!zQw2rXbL9vT
+    ports:
+      - "5000:8080"
+    depends_on:
+      - postgres
+
+volumes:
+  pgdata:
